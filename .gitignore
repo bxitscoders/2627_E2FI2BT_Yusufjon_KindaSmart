@@ -1,0 +1,21 @@
+#Byte-complied
+*.pdf
+*.zip
+
+# Geheime Daten – niemals hochladen!
+secrets.py
+settings.toml
+
+# Wird bei jedem Start neu geschrieben
+boot_out.txt
+
+# Systemdateien (macOS / Windows)
+.fseventsd/
+.Trashes
+.metadata_never_index
+.DS_Store
+._*
+System Volume Information/
+
+# Python
+__pycache__/
