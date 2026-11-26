@@ -1,1 +1,0 @@
-# 2626_E2FI2BT_Yusufjon_KindaSmart
